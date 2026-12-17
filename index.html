@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YoCard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a class="logo" href="#yocard">YoCard</a>
+
+        <nav class="menu-lateral">
+            <ul>
+                <li><a href="#ajuda">Ajuda</a></li>
+                <li><a href="#meus-cards">Meus Cards</a></li>
+                <li><a href="#comunidade">Comunidade</a></li>
+                <li><a href="#login">Fazer Login</a></li>
+            </ul>
+        </nav>
+
+        <button id="btn-theme">🌙</button>
+
+    </header>
+
+    <main class="pagina-inicial">
+
+        <div class="mural">
+
+            <!-- LADO DO USUÁRIO -->
+
+            <section class="user-section" id="meus-cards">
+
+                <div class="user-profile">
+
+                    <img
+                    src="https://i.pinimg.com/originals/1d/ec/e2/1dece2c8357bdd7cee3b15036344faf5.jpg?nii=t"
+                    alt="Foto de usuário">
+
+                    <h2>Meus Cards</h2>
+
+                </div>
+
+                <div class="cards-grid" id="user-cards">
+
+                    <button class="add-card" id="btn-add">
+                        +
+                    </button>
+
+                    <!-- Os cards do usuário aparecem aqui -->
+
+                </div>
+
+                <div class="user-post" id="user-post" hidden>
+
+                    <textarea
+                    id="text"
+                    placeholder="Escreva seu card..."></textarea>
+
+                    <div class="post-buttons">
+
+                        <button id="btn-cancel">Cancelar</button>
+
+                        <button id="btn-finish">Publicar</button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- LADO DA COMUNIDADE -->
+
+            <section class="community-section" id="comunidade">
+
+                <h2>Comunidade</h2>
+
+                <div class="cards-grid">
+
+                    <article class="card">
+                        <h3>Ana</h3>
+                        <p>Hoje é um ótimo dia para aprender algo novo!</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Pedro</h3>
+                        <p>Qual foi o melhor filme que vocês assistiram recentemente?</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Mariana</h3>
+                        <p>Às vezes, pequenas conquistas merecem grandes comemorações.</p>
+                    </article>
+
+                    <article class="card">
+                        <h3>Lucas</h3>
+                        <p>Alguém mais gosta de programar ouvindo música?</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
