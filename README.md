@@ -1,2 +1,2 @@
 # YoCard
-Social media baseado em cartões.
+Projeto de rede social baseada em cartões/cards.
